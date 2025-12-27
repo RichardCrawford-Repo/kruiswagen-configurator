@@ -210,7 +210,7 @@ export const options: Option[] = [
       'Material: 1/4" crosslink polyethylene',
       'Warranty: Australian-backed (if installed by authorised agent)',
     ],
-    images: ['/images/options/fuel-tank-151l.jpg', '/images/options/fuel-tank-151l-installed.jpg'],
+    images: ['images/options/fuel-tank-151l.jpg'],
     pdfPage: 2,
   },
   {
@@ -236,7 +236,7 @@ export const options: Option[] = [
       'Optimal properties and toughness',
       'Warranty: 5 years',
     ],
-    images: ['/images/options/snorkel.jpg'],
+    images: ['images/options/snorkel.jpg'],
     pdfPage: 9,
   },
   {
@@ -265,7 +265,7 @@ export const options: Option[] = [
       'Colour Temperature: 5000K',
       'Beam Pattern: 30° horizontal / 15° vertical',
     ],
-    images: ['/images/options/sports-bar.jpg', '/images/options/sports-bar-led.jpg'],
+    images: ['images/options/sports-bar.jpg'],
     pdfPage: 3,
   },
   {
@@ -293,7 +293,7 @@ export const options: Option[] = [
       'Weight with hardware: ~39kg',
       'Recovery Points: 2x 5T-rated',
     ],
-    images: ['/images/options/bullbar.jpg', '/images/options/bullbar-detail.jpg'],
+    images: ['images/options/bullbar.jpg', 'images/options/bullbar-winch.jpg', 'images/options/bullbar-side.jpg'],
     pdfPage: 4,
   },
   {
@@ -325,7 +325,7 @@ export const options: Option[] = [
       'Remote: 11.5 ft corded',
       'Warranty: Lifetime mechanical, 7-year electrical coverage',
     ],
-    images: ['/images/options/warn-winch.jpg'],
+    images: ['images/options/bullbar-winch.jpg'],
     pdfPage: 4,
   },
   {
@@ -375,7 +375,7 @@ export const options: Option[] = [
       'Light Temperature: 5000K',
       'Platform: Walkable mesh design',
     ],
-    images: ['/images/options/expedition-rack.jpg', '/images/options/expedition-rack-led.jpg'],
+    images: ['images/options/expedition-rack.jpg'],
     pdfPage: 6,
   },
   {
@@ -414,7 +414,7 @@ export const options: Option[] = [
       'Mounting: Rear passenger door',
       'Swing clearance: Full door access',
     ],
-    images: ['/images/options/rear-swing-tyre-ladder.jpg'],
+    images: ['images/options/rear-swing-ladder.jpg', 'images/options/rear-swing.jpg'],
     pdfPage: 7,
   },
   {
@@ -454,7 +454,7 @@ export const options: Option[] = [
       'Opening: Gullwing style',
       'Insulated: Yes',
     ],
-    images: ['/images/options/delta-storage.jpg'],
+    images: ['images/options/delta-storage.jpg', 'images/options/delta-storage-box.jpg'],
     pdfPage: 8,
   },
   {
@@ -468,6 +468,7 @@ export const options: Option[] = [
     classicPrice: 1980,
     ecoscapePrice: 1980,
     requires: ['rear-swing-gear-rack'],
+    images: ['images/options/bike-rack.jpg', 'images/options/bike-rack-storage.jpg'],
   },
   {
     id: 'aeropod',
@@ -479,6 +480,7 @@ export const options: Option[] = [
     ecoscapeStatus: 'optional',
     classicPrice: 2150,
     ecoscapePrice: 2150,
+    images: ['images/options/aeropod.jpg', 'images/options/aeropod-closed.jpg', 'images/options/aeropod-rear.jpg'],
   },
   {
     id: 'electric-steps',
@@ -497,7 +499,7 @@ export const options: Option[] = [
       'Retract for a sleek look when not in use',
       'Non-slip surfaces enhance safety in wet conditions',
     ],
-    images: ['/images/options/electric-steps.jpg'],
+    images: ['images/options/electric-steps.jpg'],
     pdfPage: 5,
   },
   {
@@ -524,7 +526,7 @@ export const options: Option[] = [
       'Coverage: Engine, gearbox, differential, and sills',
       'Available colours: KK Blue, Burnt Orange, Black',
     ],
-    images: ['/images/options/underbody-protection.jpg', '/images/options/underbody-protection-installed.jpg'],
+    images: ['images/options/bullbar.jpg'],
     pdfPage: 3,
   },
   {
@@ -572,6 +574,7 @@ export const options: Option[] = [
     ecoscapePrice: 310,
     maxQuantity: 4,
     colorChoices: ['Black', 'Orange', 'Blue'],
+    images: ['images/options/maxtrax.jpg'],
   },
   {
     id: 'arb-compressor',
@@ -713,6 +716,7 @@ export const options: Option[] = [
     classicPrice: null,
     ecoscapePrice: null,
     exclusiveGroup: 'awning',
+    images: ['images/options/manual-awning.jpg'],
   },
   {
     id: 'electric-awning-expedition',
@@ -759,6 +763,7 @@ export const options: Option[] = [
     ecoscapeStatus: 'included',
     classicPrice: 1310,
     ecoscapePrice: null,
+    images: ['images/options/bedouin-awning.jpg'],
   },
   {
     id: 'draft-skirt',
@@ -795,7 +800,7 @@ export const options: Option[] = [
       'Material: Heavy-duty canvas with mesh windows',
       'Includes: Anti-flap kit',
     ],
-    images: ['/images/options/canvas-walls.jpg'],
+    images: ['images/options/canvas-walls.jpg'],
     pdfPage: 18,
   },
   {
@@ -832,6 +837,7 @@ export const options: Option[] = [
     ecoscapeStatus: 'included',
     classicPrice: null,
     ecoscapePrice: null,
+    images: ['images/options/hatch-fan.jpg', 'images/options/hatch-fans.jpg'],
   },
   {
     id: 'inside-shower',
@@ -931,6 +937,7 @@ export const options: Option[] = [
     ecoscapeStatus: 'included',
     classicPrice: null,
     ecoscapePrice: null,
+    images: ['images/options/mattress.jpg'],
   },
   {
     id: 'rooftop-aircon',
@@ -957,7 +964,7 @@ export const options: Option[] = [
       'Mounting: Rooftop, near front',
       'Power: 240V AC',
     ],
-    images: ['/images/options/rooftop-aircon.jpg'],
+    images: ['images/options/rooftop-aircon.jpg'],
     pdfPage: 29,
   },
   {
@@ -1213,7 +1220,7 @@ export const options: Option[] = [
       'Power: 12V DC',
       'Brand: Isotherm',
     ],
-    images: ['/images/options/fridge-190l.jpg'],
+    images: ['images/options/fridge.jpg'],
     pdfPage: 32,
   },
   {
@@ -1227,6 +1234,7 @@ export const options: Option[] = [
     classicPrice: 410,
     ecoscapePrice: null,
     exclusiveGroup: 'inside-cooktop',
+    images: ['images/options/dual-induction.jpg'],
   },
   {
     id: 'single-induction',
@@ -1309,6 +1317,7 @@ export const options: Option[] = [
     classicPrice: 490,
     ecoscapePrice: null,
     exclusiveGroup: 'outside-kitchen',
+    images: ['images/options/ninja-bbq.jpg', 'images/options/galley-kitchen.jpg'],
   },
   {
     id: 'galley-kitchen',
@@ -1321,6 +1330,7 @@ export const options: Option[] = [
     classicPrice: 590,
     ecoscapePrice: 590,
     exclusiveGroup: 'outside-kitchen',
+    images: ['images/options/galley-kitchen.jpg', 'images/options/ninja-bbq.jpg'],
   },
   {
     id: 'gas-bottle',
@@ -1385,7 +1395,7 @@ export const options: Option[] = [
       'DC/DC Charger: 60A',
       'Connectivity: Bluetooth and WiFi',
     ],
-    images: ['/images/options/power-hub.jpg', '/images/options/power-hub-panel.jpg'],
+    images: ['images/options/power-hub.jpg'],
     pdfPage: 38,
   },
   {
@@ -1426,7 +1436,7 @@ export const options: Option[] = [
       'Chemistry: Lithium Iron Phosphate (LiFePO4)',
       'Cycle Life: 3000+ cycles',
     ],
-    images: ['/images/options/battery-5000wh.jpg'],
+    images: ['images/options/battery-5000wh.jpg'],
     pdfPage: 39,
   },
   {
@@ -1475,6 +1485,7 @@ export const options: Option[] = [
     classicPrice: 510,
     ecoscapePrice: null,
     exclusiveGroup: 'solar-panels',
+    images: ['images/options/solar-400w.jpg'],
   },
   {
     id: 'solar-800w',
@@ -1487,6 +1498,7 @@ export const options: Option[] = [
     classicPrice: 1590,
     ecoscapePrice: 1080,
     exclusiveGroup: 'solar-panels',
+    images: ['images/options/solar-800w.jpg', 'images/options/solar-800w-aerial.jpg'],
   },
   {
     id: 'solar-1200w',
@@ -1510,6 +1522,7 @@ export const options: Option[] = [
     ecoscapeStatus: 'optional',
     classicPrice: 1710,
     ecoscapePrice: 1710,
+    images: ['images/options/portable-solar.jpg'],
   },
 
   // ==================== LED LIGHTS & GPOs ====================
@@ -1523,6 +1536,7 @@ export const options: Option[] = [
     ecoscapeStatus: 'included',
     classicPrice: 210,
     ecoscapePrice: null,
+    images: ['images/options/reading-light.jpg'],
   },
   {
     id: 'exterior-led',
@@ -1534,6 +1548,7 @@ export const options: Option[] = [
     ecoscapeStatus: 'included',
     classicPrice: null,
     ecoscapePrice: null,
+    images: ['images/options/exterior-led.jpg'],
   },
   {
     id: 'kitchen-led',
@@ -1692,6 +1707,7 @@ export const options: Option[] = [
     classicPrice: 800,
     ecoscapePrice: null,
     exclusiveGroup: 'seating',
+    images: ['images/options/leather-seating.jpg'],
   },
   {
     id: 'dual-leather',
@@ -1728,6 +1744,7 @@ export const options: Option[] = [
     classicPrice: 645,
     ecoscapePrice: null,
     exclusiveGroup: 'flooring',
+    images: ['images/options/vinyl-floor.jpg'],
   },
   {
     id: 'interior-natural',
@@ -1740,6 +1757,7 @@ export const options: Option[] = [
     classicPrice: 0,
     ecoscapePrice: 0,
     exclusiveGroup: 'interior-finish',
+    images: ['images/options/interior-natural.jpg'],
   },
   {
     id: 'interior-contemporary',
@@ -1815,7 +1833,7 @@ export const options: Option[] = [
       'Includes: KK Padded Bag',
       'External mount: Yes',
     ],
-    images: ['/images/options/smart-tv.jpg', '/images/options/smart-tv-mounted.jpg'],
+    images: ['images/options/smart-tv.jpg'],
     pdfPage: 43,
   },
   {
@@ -1841,6 +1859,7 @@ export const options: Option[] = [
     classicPrice: 320,
     ecoscapePrice: 320,
     exclusiveGroup: 'starlink',
+    images: ['images/options/starlink.jpg'],
   },
   {
     id: 'starlink-roof',
